@@ -2,8 +2,8 @@
 
 namespace App\Models;
 
-use App\Enums\Plataforma;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Categoria extends Model
 {
@@ -14,5 +14,4 @@ class Categoria extends Model
     {
         return $this->hasMany(Producte::class);
     }
-
 }

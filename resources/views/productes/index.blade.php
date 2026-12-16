@@ -6,7 +6,7 @@
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h1 class="h3">Productes</h1>
         {{-- Botó opcional per crear-ne un de nou --}}
-        {{-- <a href="{{ route('elements.create') }}" class="btn btn-success">Nou</a> --}}
+        <a href="{{ route('productes.create') }}" class="btn btn-success">Nou producte</a>
     </div>
     <p>
         <a href="{{ route('productes.index') }}">Totes</a>
@@ -25,6 +25,7 @@
             <th>Nom</th>
             <th>Plataforma</th>
             <th>Preu</th>
+            <th>Categoria</th>
             <th></th>
         </tr>
         </thead>
@@ -35,6 +36,7 @@
                 <td>{{ $producte->nom }}</td>
                 <td>{{ $producte->plataforma }}</td>
                 <td>{{ number_format($producte->preu_venda,2) }} €</td>
+                <td>{{ $producte->categoria?->nom }}</td>
                 <td class="text-end">
                     {{-- <a href="{{ route('elements.show', $element) }}" class="btn btn-sm btn-outline-primary">Veure</a> --}}
                 </td>
